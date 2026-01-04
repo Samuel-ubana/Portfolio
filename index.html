@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samuel Ubana | Frontend Developer</title>
+  <meta name="description" content="Frontend Developer portfolio of Samuel Ubana. HTML, CSS, JavaScript projects for employers and clients." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    section { padding: 5rem 1.5rem; max-width: 1100px; margin: auto; }
+    h1, h2, h3 { color: #f9fafb; }
+    h1 { font-size: 3rem; margin-bottom: 1rem; }
+    h2 { font-size: 2rem; margin-bottom: 2rem; }
+    p { color: #9ca3af; }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero p { max-width: 650px; margin: 0 auto 2rem; }
+    .btns { display: flex; gap: 1rem; justify-content: center; }
+    .btn {
+      padding: 0.75rem 1.5rem;
+      border-radius: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-primary { background: #f9fafb; color: #020617; }
+    .btn-outline { border: 1px solid #334155; }
+
+    /* Skills */
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
+    .skill { background: #020617; padding: 1rem; border-radius: 12px; text-align: center; }
+
+    /* Projects */
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+    .project {
+      background: #020617;
+      padding: 1.5rem;
+      border-radius: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .project small { color: #64748b; }
+    .links { display: flex; gap: 1rem; margin-top: 0.5rem; }
+    .links a { text-decoration: underline; font-size: 0.9rem; }
+    
+
+    /* Contact */
+    .contact { text-align: center; }
+    .contact a { display: inline-block; margin: 0 0.75rem; }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.85rem;
+      color: #64748b;
+      background: #020617;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Samuel Ubana</h1>
+    <p>Frontend Developer | Civil Engineering Graduate</p>
+    <p>
+      I build responsive, user-focused websites and web applications using clean HTML, CSS, and JavaScript. My engineering background brings structure, logic, and attention to detail to every project.
+    </p>
+    <div class="btns">
+      <a href="CV.pdf" class="btn btn-outline" download>Download CV</a>  
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a frontend developer with hands-on experience building modern, responsive interfaces. I work primarily with JavaScript and also use React when projects require scalability. I am open to both employment and freelance opportunities. I am passionate about creating seamless user experiences and continuously improving my skills in web development.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Responsive Design</div>
+      <div class="skill">Git & GitHub</div>
+      <div class="skill">Basic React</div>
+      <div class="skill">Problem Solving</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Responsive Business Website</h3>
+        <p>Designed and built a professional business website that works across all devices with optimized performance.</p>
+        <small>HTML • CSS • JavaScript</small>
+        <div class="links">
+          <a href="https://samuel-ubana.github.io/swipe-project/">Live Demo</a>
+          <a href="https://github.com/Samuel-ubana">GitHub</a>
+        </div>
+      </div>
+      <div class="project">
+        <h3>A photographer's website layout</h3>
+        <p>Built a basic HTML and CSS project showing different images taken and uploaded by a photographer on a website</p>
+        <small>HTML • CSS</small>
+        <div class="links">
+          <a href="https://samuel-ubana.github.io/grid-project/">Live Demo</a>
+          <a href="https://github.com/Samuel-ubana">GitHub</a>
+        </div>
+      </div>
+      <div class="project">
+        <h3>Interactive Dashboard</h3>
+        <p>Ambient sound mixer designed with vanilla JS</p>
+        <small>HTML • CSS • JavaScript</small>
+        <div class="links">
+          <a href="https://samuel-ubana.github.io/Ambient-sound-mixer/">Live Demo</a>
+          <a href="https://github.com/Samuel-ubana">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Let’s discuss opportunities or projects.</p>
+    <a href="mailto:sammieubana@gmail.com">Email</a>
+    <a href="https://github.com" target="https://github.com/Samuel-ubana?tab=repositories">GitHub</a>
+    <a href="https://linkedin.com" target="http://linkedin.com/in/obase-ojei-ubana-174b2639a">LinkedIn</a>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Samuel Ubana. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
